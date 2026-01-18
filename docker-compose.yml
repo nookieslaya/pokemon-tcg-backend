@@ -10,7 +10,7 @@ services:
     depends_on:
       - db
     ports:
-      - "4001:3000"
+      - "${API_HOST_PORT:-4001}:3000"
     networks:
       - tasknet
     restart: unless-stopped

@@ -14,6 +14,10 @@ app.get("/health", (req, res) => {
   res.json({ status: "ok" });
 });
 
+app.get("/api/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
 app.use("/api/auth", authRouter);
 app.use("/api/collection", collectionRouter);
 app.use("/api/wishlist", wishlistRouter);
